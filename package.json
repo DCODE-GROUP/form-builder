@@ -15,7 +15,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com:DCODE-GROUP/form-builder.git"
+    "url": "git+https://github.com/DCODE-GROUP/form-builder.git"
   },
   "bugs": {
     "url": "https://github.com/DCODE-GROUP/form-builder/issues"
@@ -24,7 +24,7 @@
   "name": "@dcodegroup-au/form-builder",
   "author": "DCODE GROUP",
   "keywords": [],
-  "version": "4.0.3",
+  "version": "4.0.4",
   "dependencies": {
     "@tailwindcss/forms": "^0.5.10",
     "@tailwindcss/postcss": "^4.1.10",
